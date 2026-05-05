@@ -1,0 +1,19 @@
+{
+    "type": "object",
+    "properties": {
+        "pid": {
+            "type": "string",
+            "maxLength": 255
+        },
+        "calendar_date": {
+            "bsonType": ["date", "null"]
+        },
+        "day": 
+        {
+            "type": ["integer", "null"]
+        },
+        "recorded_wear_time_hrs": {
+            "type": ["number", "null"]
+        }
+    }
+}

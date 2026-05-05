@@ -1,0 +1,258 @@
+{
+    "type": "object",
+    "properties": {
+        "pid": {
+            "type": "string",
+            "maxLength": 255
+        },
+        "filename":{
+            "anyOf": [
+                {"type": "null"},
+                {"type": "string", "maxLength" : 255}
+            ]
+        },
+        "weekday": {
+            "anyOf": [
+                {"type": "null"},
+                {"type": "string", "maxLength" : 255}
+            ]
+        },
+        "calendar_date": {
+            "anyOf": [
+                {"type": "null"},
+                {"type": "string", "maxLength" : 255}
+            ]
+        },
+        "window_number": {
+            "type": ["integer", "null"]
+        },
+        "start_end_window": {
+            "anyOf": [
+                {"type": "null"},
+                {"type": "string", "maxLength" : 255}
+            ]
+        },
+        "sleeponset": {
+            "anyOf": [
+                {"type": "null"},
+                {"type": "string", "maxLength" : 255}
+            ]
+        },
+        "sleeponset_ts":{
+            "anyOf": [
+                {"type": "null"},
+                {"type": "string", "maxLength" : 255}
+            ]
+        },
+        "wakeup": {
+            "anyOf": [
+                {"type": "null"},
+                {"type": "string", "maxLength" : 255}
+            ]
+        },    
+        "wakeup_ts": {
+            "anyOf": [
+                {"type": "null"},
+                {"type": "string", "maxLength" : 255}
+            ]
+        },
+        "night_number": {
+            "type": ["integer", "null"]
+        },
+        "daysleeper": {
+            "type": ["integer", "null"]
+        },
+        "cleaningcode": {
+            "anyOf": [
+                {"type": "null"},
+                {"type": "string", "maxLength" : 255}
+            ]
+        },
+        "guider": {
+            "anyOf": [
+                {"type": "null"},
+                {"type": "string", "maxLength" : 255}
+            ]
+        },
+        "sleeplog_used":{
+            "type": ["integer", "null"]
+        },
+        "acc_available": {
+            "type": ["integer", "null"]
+        },
+        "nonwear_perc_day":{
+            "bsonType": ["decimal", "null"],
+            "minimum": { "$numberDecimal": "-99999.99999" },
+            "maximum": { "$numberDecimal": "99999.99999" },
+            "multipleOf": { "$numberDecimal": "0.00001" }
+        },
+        "nonwear_perc_spt":{
+            "bsonType": ["decimal", "null"],
+            "minimum": { "$numberDecimal": "-99999.99999" },
+            "maximum": { "$numberDecimal": "99999.99999" },
+            "multipleOf": { "$numberDecimal": "0.00001" }
+        },
+        "nonwear_perc_day_spt":{
+            "bsonType": ["decimal", "null"],
+            "minimum": { "$numberDecimal": "-99999.99999" },
+            "maximum": { "$numberDecimal": "99999.99999" },
+            "multipleOf": { "$numberDecimal": "0.00001" }
+        },
+        "dur_spt_sleep_min":{
+            "bsonType": ["decimal", "null"],
+            "minimum": { "$numberDecimal": "-99999.99999" },
+            "maximum": { "$numberDecimal": "99999.99999" },
+            "multipleOf": { "$numberDecimal": "0.00001" }
+        },
+        "dur_spt_wake_IN_min":{
+            "bsonType": ["decimal", "null"],
+            "minimum": { "$numberDecimal": "-99999.99999" },
+            "maximum": { "$numberDecimal": "99999.99999" },
+            "multipleOf": { "$numberDecimal": "0.00001" }
+        },
+        "dur_spt_wake_LIG_min":{
+            "bsonType": ["decimal", "null"],
+            "minimum": { "$numberDecimal": "-99999.99999" },
+            "maximum": { "$numberDecimal": "99999.99999" },
+            "multipleOf": { "$numberDecimal": "0.00001" }
+        },
+        "dur_spt_wake_MOD_min":{
+            "bsonType": ["decimal", "null"],
+            "minimum": { "$numberDecimal": "-99999.99999" },
+            "maximum": { "$numberDecimal": "99999.99999" },
+            "multipleOf": { "$numberDecimal": "0.00001" }
+        },
+        "dur_spt_wake_VIG_min":{
+            "bsonType": ["decimal", "null"],
+            "minimum": { "$numberDecimal": "-99999.99999" },
+            "maximum": { "$numberDecimal": "99999.99999" },
+            "multipleOf": { "$numberDecimal": "0.00001" }
+        },
+        "dur_day_IN_unbt_min":{
+            "bsonType": ["decimal", "null"],
+            "minimum": { "$numberDecimal": "-99999.99999" },
+            "maximum": { "$numberDecimal": "99999.99999" },
+            "multipleOf": { "$numberDecimal": "0.00001" }
+        },
+        "dur_day_LIG_unbt_min":{
+            "bsonType": ["decimal", "null"],
+            "minimum": { "$numberDecimal": "-99999.99999" },
+            "maximum": { "$numberDecimal": "99999.99999" },
+            "multipleOf": { "$numberDecimal": "0.00001" }
+        },
+        "dur_day_MOD_unbt_min":{
+            "bsonType": ["decimal", "null"],
+            "minimum": { "$numberDecimal": "-99999.99999" },
+            "maximum": { "$numberDecimal": "99999.99999" },
+            "multipleOf": { "$numberDecimal": "0.00001" }
+        },
+        "dur_day_VIG_unbt_min":{
+            "bsonType": ["decimal", "null"],
+            "minimum": { "$numberDecimal": "-99999.99999" },
+            "maximum": { "$numberDecimal": "99999.99999" },
+            "multipleOf": { "$numberDecimal": "0.00001" }
+        },
+        "dur_day_MVPA_bts_10_min":{
+            "bsonType": ["decimal", "null"],
+            "minimum": { "$numberDecimal": "-99999.99999" },
+            "maximum": { "$numberDecimal": "99999.99999" },
+            "multipleOf": { "$numberDecimal": "0.00001" }
+        },
+        "dur_day_MVPA_bts_5_10_min":{
+            "bsonType": ["decimal", "null"],
+            "minimum": { "$numberDecimal": "-99999.99999" },
+            "maximum": { "$numberDecimal": "99999.99999" },
+            "multipleOf": { "$numberDecimal": "0.00001" }
+        },
+        "dur_day_MVPA_bts_1_5_min":{
+            "bsonType": ["decimal", "null"],
+            "minimum": { "$numberDecimal": "-99999.99999" },
+            "maximum": { "$numberDecimal": "99999.99999" },
+            "multipleOf": { "$numberDecimal": "0.00001" }
+        },
+        "dur_day_IN_bts_30_min":{
+            "bsonType": ["decimal", "null"],
+            "minimum": { "$numberDecimal": "-99999.99999" },
+            "maximum": { "$numberDecimal": "99999.99999" },
+            "multipleOf": { "$numberDecimal": "0.00001" }
+        },
+        "dur_day_IN_bts_20_30_min":{
+            "bsonType": ["decimal", "null"],
+            "minimum": { "$numberDecimal": "-99999.99999" },
+            "maximum": { "$numberDecimal": "99999.99999" },
+            "multipleOf": { "$numberDecimal": "0.00001" }
+        },
+        "dur_day_IN_bts_10_20_min":{
+            "bsonType": ["decimal", "null"],
+            "minimum": { "$numberDecimal": "-99999.99999" },
+            "maximum": { "$numberDecimal": "99999.99999" },
+            "multipleOf": { "$numberDecimal": "0.00001" }
+        },
+        "dur_day_LIG_bts_10_min":{
+            "bsonType": ["decimal", "null"],
+            "minimum": { "$numberDecimal": "-99999.99999" },
+            "maximum": { "$numberDecimal": "99999.99999" },
+            "multipleOf": { "$numberDecimal": "0.00001" }
+        },
+        "dur_day_LIG_bts_5_10_min":{
+            "bsonType": ["decimal", "null"],
+            "minimum": { "$numberDecimal": "-99999.99999" },
+            "maximum": { "$numberDecimal": "99999.99999" },
+            "multipleOf": { "$numberDecimal": "0.00001" }
+        },
+        "dur_day_LIG_bts_1_5_min":{
+            "bsonType": ["decimal", "null"],
+            "minimum": { "$numberDecimal": "-99999.99999" },
+            "maximum": { "$numberDecimal": "99999.99999" },
+            "multipleOf": { "$numberDecimal": "0.00001" }
+        },
+        "dur_day_total_IN_min":{
+            "bsonType": ["decimal", "null"],
+            "minimum": { "$numberDecimal": "-99999.99999" },
+            "maximum": { "$numberDecimal": "99999.99999" },
+            "multipleOf": { "$numberDecimal": "0.00001" }
+        },
+        "dur_day_total_LIG_min":{
+            "bsonType": ["decimal", "null"],
+            "minimum": { "$numberDecimal": "-99999.99999" },
+            "maximum": { "$numberDecimal": "99999.99999" },
+            "multipleOf": { "$numberDecimal": "0.00001" }
+        },
+        "dur_day_total_MOD_min":{
+            "bsonType": ["decimal", "null"],
+            "minimum": { "$numberDecimal": "-99999.99999" },
+            "maximum": { "$numberDecimal": "99999.99999" },
+            "multipleOf": { "$numberDecimal": "0.00001" }
+        },
+        "dur_day_total_VIG_min":{
+            "bsonType": ["decimal", "null"],
+            "minimum": { "$numberDecimal": "-99999.99999" },
+            "maximum": { "$numberDecimal": "99999.99999" },
+            "multipleOf": { "$numberDecimal": "0.00001" }
+        },
+        "dur_day_min":{
+            "bsonType": ["decimal", "null"],
+            "minimum": { "$numberDecimal": "-99999.99999" },
+            "maximum": { "$numberDecimal": "99999.99999" },
+            "multipleOf": { "$numberDecimal": "0.00001" }
+        },
+        "dur_spt_min":{
+            "bsonType": ["decimal", "null"],
+            "minimum": { "$numberDecimal": "-99999.99999" },
+            "maximum": { "$numberDecimal": "99999.99999" },
+            "multipleOf": { "$numberDecimal": "0.00001" }
+        },
+        "dur_day_spt_min":{
+            "bsonType": ["decimal", "null"],
+            "minimum": { "$numberDecimal": "-99999.99999" },
+            "maximum": { "$numberDecimal": "99999.99999" },
+            "multipleOf": { "$numberDecimal": "0.00001" }
+        },
+        "sleep_efficiency_after_onset":{
+            "bsonType": ["decimal", "null"],
+            "minimum": { "$numberDecimal": "-99999.99999" },
+            "maximum": { "$numberDecimal": "99999.99999" },
+            "multipleOf": { "$numberDecimal": "0.00001" }
+        }
+    }
+}

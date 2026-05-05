@@ -1,0 +1,112 @@
+{
+    "type": "object",
+    "properties":{
+        "pid": {
+            "type": "string",
+            "maxLength": 255
+        },
+        "timepoint": {
+            "type": "string",
+            "maxLength": 255
+        },
+        "date": {
+            "type": ["string", "null"]
+        },
+        "day": {
+            "anyOf": [
+                {"type": "null"},
+                {"type": "string", "maxLength" : 50}
+            ]
+        },
+        "time": {
+            "type": ["string", "null"]
+        },
+        "timestamp":{
+            "bsonType": ["date", "null"]
+        },
+        "cgm_auc": {
+            "bsonType": ["decimal", "null"],
+            "minimum": { "$numberDecimal": "-99999.99999" },
+            "maximum": { "$numberDecimal": "99999.99999" },
+            "multipleOf": { "$numberDecimal": "0.00001" }
+        },
+        "meal_comment": {
+            "type": "string"
+        },
+        "foods": {
+            "type": "string"
+        },
+        "raw_data": {
+            "type": "string"
+        },
+        "leftover": {
+            "type": "string"
+        },
+        "comments": {
+            "type": "string"
+        },
+        "reviewer_notes": {
+            "type": "string"
+        },
+        "serving_size": {
+            "anyOf": [
+                {"type": "null"},
+                {"type": "string", "maxLength" : 255}
+            ]
+        },
+        "weight_g": {
+            "type": ["number", "null"]
+        },
+        "calories": {
+            "type": ["number", "null"]
+        },
+        "calories_from_fat":{
+            "type": ["number", "null"]
+        },
+        "total_fat_g":{
+            "type": ["number", "null"]
+        },
+        "saturated_fat_g":{
+            "type": ["number", "null"]
+        },
+        "trans_fat_g":{
+            "type": ["number", "null"]
+        },
+        "cholesterol_mg":{
+            "type": ["number", "null"]
+        },
+        "sodium_mg":{
+            "type": ["number", "null"]
+        },
+        "total_carbs_g":{
+            "type": ["number", "null"]
+        },
+        "fiber_g":{
+            "type": ["number", "null"]
+        },
+        "sugars_g":{
+            "type": ["number", "null"]
+        },
+        "net_carbs_g":{
+            "type": ["number", "null"]
+        },
+        "protein_g":{
+            "type": ["number", "null"]
+        },
+        "monounsaturated_fat_g":{
+            "type": ["number", "null"]
+        },
+        "polyunsaturated_fat_g":{
+            "type": ["number", "null"]
+        },
+        "source": {
+            "type": "string"
+        },
+        "glycemic_load": {
+            "type": ["number", "null"]
+        },
+        "created_at": {
+            "bsonType": ["date", "null"]
+        }
+    }
+}

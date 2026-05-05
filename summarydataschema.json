@@ -1,0 +1,43 @@
+{
+    "type": "object",
+    "properties": {
+        "pid": {
+            "type": "string",
+            "maxLength": 255
+        },
+        "file_name": {
+            "type": "string",
+            "maxLength": 255
+        },
+        "file_size": {
+            "type": ["integer", "null"]
+        },
+        "file_deviceID": {
+            "anyOf": [
+                {"type": "null"},
+                {"type": "string", "maxLength" : 255}
+            ]
+        },
+        "file_startTime": {
+            "bsonType": ["date", "null"]
+        },
+        "file_endTime": {
+            "bsonType": ["date", "null"]
+        },
+        "wearTime_numNonWearEpisodes": {
+            "type": ["integer", "null"]
+        },
+        "wearTime_overall": {
+            "bsonType": ["decimal", "null"],
+            "minimum": { "$numberDecimal": "-99999.99999" },
+            "maximum": { "$numberDecimal": "99999.99999" },
+            "multipleOf": { "$numberDecimal": "0.00001" }
+        },
+        "nonWearTime_overall": {
+            "bsonType": ["decimal", "null"],
+            "minimum": { "$numberDecimal": "-99999.99999" },
+            "maximum": { "$numberDecimal": "99999.99999" },
+            "multipleOf": { "$numberDecimal": "0.00001" }
+        }
+    }
+}

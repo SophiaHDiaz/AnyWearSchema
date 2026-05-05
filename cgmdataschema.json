@@ -1,0 +1,45 @@
+{
+    "type": "object",
+    "properties": {
+        "pid": {
+            "type": "string", 
+            "maxLength": 50
+        },
+        "timepoint": {
+            "type": "string",
+            "maxLength": 50
+        },
+        "device_timestamp": {
+            "type": "string",
+            "maxLength": 50
+
+        },
+        "device": {
+            "anyOf": [
+                {"type": "null"},
+                {"type": "string", "maxLength" : 100}
+            ]
+        },
+        "serial_number": {
+            "anyOf": [
+                {"type": "null"},
+                {"type": "string", "maxLength" : 100}
+            ]
+        },
+        "record_type": {
+            "type": ["integer", "null"]
+        },
+        "historic_glucose_mg_dl": {
+            "type": ["number", "null"]
+        },
+        "date":{
+            "type": ["string", "null"]
+        },
+        "time": {
+            "type": ["string", "null"]
+        }
+
+        
+
+    }
+}

@@ -1,0 +1,30 @@
+{
+    "type": "object",
+    "properties": {
+        "pid": {
+            "type": "string",
+            "maxLength": 255
+        },
+        "timestamp": {
+            "bsonType": "date"
+        },
+        "acc": {
+            "type": ["number", "null"]
+        },
+        "light": {
+            "type": ["number", "null"]
+        },
+        "moderate_vigorous": {
+            "type": ["number", "null"]
+        },
+        "sedentary": {
+            "type": ["number", "null"]
+        },
+        "sleep": {
+            "type": ["number", "null"]
+        },
+        "MET": {
+            "type": ["number", "null"]
+        }
+    }
+}
